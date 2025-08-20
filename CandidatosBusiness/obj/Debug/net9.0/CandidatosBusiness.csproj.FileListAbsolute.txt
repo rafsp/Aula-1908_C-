@@ -1,0 +1,15 @@
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\bin\Debug\net9.0\CandidatosBusiness.deps.json
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\bin\Debug\net9.0\CandidatosBusiness.dll
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\bin\Debug\net9.0\CandidatosBusiness.pdb
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\bin\Debug\net9.0\CandidatosModel.dll
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\bin\Debug\net9.0\CandidatosModel.pdb
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.csproj.AssemblyReference.cache
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.AssemblyInfoInputs.cache
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.AssemblyInfo.cs
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.csproj.CoreCompileInputs.cache
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\Candidat.2A1847D4.Up2Date
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.dll
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\refint\CandidatosBusiness.dll
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.pdb
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosBusiness\obj\Debug\net9.0\ref\CandidatosBusiness.dll

@@ -1,0 +1,11 @@
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\bin\Debug\net9.0\CandidatosModel.deps.json
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\bin\Debug\net9.0\CandidatosModel.dll
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\bin\Debug\net9.0\CandidatosModel.pdb
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\CandidatosModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\CandidatosModel.AssemblyInfoInputs.cache
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\CandidatosModel.AssemblyInfo.cs
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\CandidatosModel.csproj.CoreCompileInputs.cache
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\CandidatosModel.dll
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\refint\CandidatosModel.dll
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\CandidatosModel.pdb
+C:\Projetos\Fiap\Nova pasta\webapi\CandidatosModel\obj\Debug\net9.0\ref\CandidatosModel.dll
